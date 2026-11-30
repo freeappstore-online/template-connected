@@ -2,7 +2,11 @@
 
 This source is app-owned after scaffolding. Keep existing screens, layouts and data.
 The SDK Shell is the supported default; a custom accessible frame is supported.
-Keep a reachable Profile in both auth states, shared theme/text preferences,
+Navigate with the Shell topbar: one icon + word NavItem per primary screen.
+The app's name shows only in the 16px bottom bar, never in the topbar.
+Not every app needs sign-in: keep Shell signIn={false} (a Settings page with
+preferences only) unless a feature needs an account.
+Keep a reachable Profile or Settings page, shared theme/text preferences,
 keyboard navigation, visible focus, loading/error feedback and page zoom.
 Public screens stay public; gate private features at their data boundary.
 Share the existing SDK/Auth instance with Shell, Profile and connected features.
