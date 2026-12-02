@@ -1,7 +1,7 @@
 {
-  "cliVersion": "0.4.129",
-  "sdkVersion": "0.21.32",
-  "sourceSha": "05fc42bc3688615fe9b63b6d0ff2c656fae75af5",
+  "cliVersion": "0.4.130",
+  "sdkVersion": "0.21.35",
+  "sourceSha": "f0226274a1b16f3e8c5961449ace42fa43f5d7ba",
   "preset": "connected",
   "managedPaths": [
     "pnpm-workspace.yaml",
@@ -47,7 +47,7 @@
     "web/src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
     "web/index.html": "b1135ca954733c4e581e126adaeacd11cea14d8bbba00dbea52d5678868cba8d",
     "web/public/manifest.json": "cc051884965ea68433fdd6d9a6360997aa9af24f3d95d2f2d5bf26354976015d",
-    "web/src/index.css": "6e373f814ecc9dc55ecca3f5059e4d62f36349000d80026fa6bec24dae927567",
+    "web/src/index.css": "cd8a6e13350988ad8c546c7b1e23e0390031047eedbe3a44feff9b4a44d1e14d",
     "web/src/App.tsx": "7a8680c0bafc20afa11661eacf8339aa69713b16e57c200e64294de63ac9dd81",
     "LICENSE": "4356c15a505fb89e73f8f7464c6035780750c67d78f0ad8c03adada10fab2708",
     "web/src/pwa.ts": "ac0d6e5384eee24333b7f72af73897fdd80ab57532e093f25e8cc20053e3cf15",
