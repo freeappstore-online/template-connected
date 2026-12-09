@@ -1,7 +1,7 @@
 {
   "cliVersion": "0.4.140",
-  "sdkVersion": "0.22.0",
-  "sourceSha": "af4173117d6a7227557e55fffaa5592397edb7e0",
+  "sdkVersion": "0.22.8",
+  "sourceSha": "32644debe64373698b694e38361142411d5ed46a",
   "preset": "connected",
   "managedPaths": [
     "pnpm-workspace.yaml",
