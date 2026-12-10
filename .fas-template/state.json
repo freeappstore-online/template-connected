@@ -1,7 +1,7 @@
 {
-  "cliVersion": "0.4.140",
+  "cliVersion": "0.4.141",
   "sdkVersion": "0.22.8",
-  "sourceSha": "32644debe64373698b694e38361142411d5ed46a",
+  "sourceSha": "398246b64ed03e1a5ee926982b47c43fed9dbbaa",
   "preset": "connected",
   "managedPaths": [
     "pnpm-workspace.yaml",
@@ -38,7 +38,7 @@
     "web/package.json": "87dddfe854576cf335ebbc9df618af17ab9d1f046071709ccc26640fd5527d4c",
     "web/vite.config.ts": "bb571bcbc73995c9e73584004dcc78075f410ca681727f7649dc01982b7f38f6",
     "web/tsconfig.json": "2a32142d94e1faa26a839a5fcddb678fe88f18111712e615275fda6202058e61",
-    "web/tsconfig.app.json": "f9e9ee8c645fdbebc03639f505d71aab93ab714269e54fb51368f4e7d201bb4d",
+    "web/tsconfig.app.json": "44ce68655706a1210780510d9f377e0ba0a0f7f4d8585ab13d7ddbc221be4637",
     "web/tsconfig.node.json": "a6c5e50cb7cff6a91ace23c94f73a0b002b7d3ace6dbd01edd9c180844ebea0c",
     "web/src/main.tsx": "4ef6729458a4f02fde276e3bf60222feb65367b374cf96e5aaf4140ba24d445c",
     ".gitignore": "d9553d5932d1aaef36f6367acafa5f56d1d965718a2918030bcb29b16b6f50ba",
