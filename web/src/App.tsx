@@ -6,9 +6,10 @@ import { type NavItem, PageHeader, Shell } from "@freeappstore/sdk/ui";
 // "APPID" is replaced by the CLI scaffold or deployment flow with this app's id.
 export const fas = initApp({ appId: "APPID" });
 
-// The app's screens. Shell renders them as the topbar navigation: icon + word
-// buttons with the current screen highlighted, collapsing to a menu on phones.
-// The topbar is for navigation only; the app's name shows in the bottom bar.
+// The app's screens. Shell renders them as icon + word tabs with the current
+// screen highlighted: a bottom tab bar on phones and tablets (navPlacement="bottom",
+// below 1024px, where PageHeader titles hide visually), the topbar on computers.
+// The app's name shows in the 16px bottom bar of an installed app.
 // Add one entry per primary screen; `title` becomes the browser tab title.
 // Settings and About are not screens: they live behind the topbar's settings
 // button (Shell's built-in Settings page, `about` at its bottom).
@@ -45,7 +46,7 @@ export default function App() {
   // The 16px bottom bar shows the app's name with "Install app" (worded per
   // device) in a browser tab, and with the app's address once installed.
   return (
-    <Shell app={fas} appName={"APPNAME_JS"} nav={NAV} onNavigate={navigate} about={ABOUT} signIn>
+    <Shell app={fas} appName={"APPNAME_JS"} nav={NAV} navPlacement="bottom" onNavigate={navigate} about={ABOUT} signIn>
       <div className="mx-auto w-full max-w-3xl p-4 sm:p-8">
         <Screen />
       </div>
